@@ -1,0 +1,19 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "app_camera.c"
+        "app_frame.c"
+        "app_wifi.c"
+        "app_webserver.c"
+        "app_vision.c"
+        "app_vision_result.c"
+        "app_reference.c"
+        "app_monitor.c"
+        "app_adc.c"
+        "vision_color.c"
+        "app_motor.c"
+        "app_control.c"
+
+    INCLUDE_DIRS
+        "../include"
+)
